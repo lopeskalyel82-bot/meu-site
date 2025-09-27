@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.calendly.com	TRUE	/	FALSE	1999999999	__cf_bm	NEB9HXb5kVGyVAN6ozgCYFO4V1xCBtiLFmmnvtcSMPE-1758912278-1.0.1.1-Q_Vhk4i8mUrXwzEkITrO3eOffQtdpnnNWpl4JQUQnqmCcXZ_8b7B.8E3X_.CklNcOKtDse1et30POIEaX94iNrJhrnE1n.ON7B92S1ojNDI
+.calendly.com	TRUE	/	FALSE	1999999999	_cfuvid	Dhay5titXDZWnVM8OIFVRjvr98nfhhpmmxuiWZsU49c-1758912278666-0.0.1.1-604800000
+assets.calendly.com	TRUE	/	FALSE	1999999999	SameSite	None
+
